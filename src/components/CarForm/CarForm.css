@@ -1,0 +1,32 @@
+.car-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.car-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #c4212a;
+}
+
+.car-form input {
+  padding: 8px;
+  font: inherit;
+  border: 2px solid #1597d4;
+}
+
+.form-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.form-buttons button {
+  padding: 12px 24px;
+  background: #fff;
+  color: #c4212a;
+  border: 2px solid #e0313a;
+}
