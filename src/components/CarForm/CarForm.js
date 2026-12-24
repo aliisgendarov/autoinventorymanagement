@@ -32,7 +32,7 @@ export default function CarForm({ editingCar, onAdd, onUpdate, onCancel }) {
     };
 
     if (!data.model || !data.vendor || !data.imageUrl || data.price <= 0) {
-      alert("Bütün xanaları düzgün doldurun.");
+      alert("Please fill in all fields correctly.");
       return;
     }
 
@@ -49,21 +49,15 @@ export default function CarForm({ editingCar, onAdd, onUpdate, onCancel }) {
       {fields.map((field) => (
         <label key={field}>
           {field}
-          <input
-            name={field}
-            type={field === "price" ? "number" : "text"}
-            value={form[field]}
-            onChange={handleChange}
-          />
+          <input name={field} type={field === "price" ? "number" : "text"} value={form[field]}
+            onChange={handleChange} />
         </label>
       ))}
 
       <div className="form-buttons">
         <button type="submit" disabled={Boolean(editingCar)}>ADD</button>
         <button type="submit" disabled={!editingCar}>UPDATE</button>
-        {editingCar && (
-          <button type="button" onClick={onCancel}>Ləğv et</button>
-        )}
+        {editingCar && ( <button type="button" onClick={onCancel}>CANCEL</button> )}
       </div>
     </form>
   );
